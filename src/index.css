@@ -1,0 +1,100 @@
+/* TreeView Card Styles */
+.treeview-card {
+  background: #f8fafc;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px #0001;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  transition: box-shadow 0.2s;
+}
+.treeview-card:hover {
+  box-shadow: 0 2px 8px #60a5fa33;
+}
+.treeview-icon {
+  font-weight: 700;
+  font-size: 18px;
+  width: 22px;
+  text-align: center;
+  user-select: none;
+}
+.treeview-icon-branch {
+  cursor: pointer;
+  color: #2563eb;
+}
+.treeview-icon-leaf {
+  color: #94a3b8;
+}
+.treeview-label {
+  margin-right: 8px;
+  color: #0f172a;
+  font-weight: 500;
+  font-size: 15px;
+}
+.treeview-input {
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 2px 6px;
+  width: 100px;
+  font-size: 14px;
+}
+.treeview-btn-add {
+  color: #16a34a;
+  background: #dcfce7;
+  border-radius: 4px;
+  padding: 0 6px;
+  border: none;
+}
+.treeview-btn-remove {
+  color: #dc2626;
+  background: #fee2e2;
+  border-radius: 4px;
+  padding: 0 6px;
+  border: none;
+}
+.treeview-btn-edit {
+  color: #2563eb;
+  background: #dbeafe;
+  border-radius: 4px;
+  padding: 0 6px;
+  border: none;
+}
+.treeview-children {
+  margin-left: 8px;
+  border-left: 2px solid #e0e7ef;
+  padding-left: 8px;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
